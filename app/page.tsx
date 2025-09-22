@@ -319,14 +319,14 @@ export default function MasterDashboard() {
             <div className="flex flex-col sm:flex-row justify-between items-start gap-4 px-4 sm:px-6 lg:px-8">
               {/* Logo in top left */}
               <div className="flex-shrink-0 flex items-center order-1 sm:order-1">
-                <Image
+                {/* <Image
                   src={logo}
                   alt="SAGAR PIPES"
                   width={200}
                   height={100}
                   className="h-20 w-60 sm:h-20 lg:h-24 object-contain"
                   priority
-                />
+                /> */}
               </div>
 
               {/* Logout button - mobile top right, desktop top right */}
@@ -345,8 +345,7 @@ export default function MasterDashboard() {
                 <div className="flex items-center justify-center space-x-2 sm:space-x-3 mb-3 sm:mb-4">
                   <Sparkles className="h-6 w-6 sm:h-8 sm:w-8 lg:h-10 lg:w-10 text-red-600 animate-pulse" />
                   <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold bg-gradient-to-r from-red-600 via-orange-600 to-red-700 bg-clip-text text-transparent">
-                    SAGAR PIPES
-                  </h1>
+                Piramal Petroleum Private Limited                  </h1>
                   <Sparkles className="h-6 w-6 sm:h-8 sm:w-8 lg:h-10 lg:w-10 text-orange-600 animate-pulse" />
                 </div>
                 <p className="text-muted-foreground text-sm sm:text-lg lg:text-xl xl:text-2xl font-medium px-2">
