@@ -83,7 +83,7 @@ export default function MasterDashboard() {
   const fetchLoginData = async (): Promise<User[]> => {
     try {
       const response = await fetch(
-        "https://script.google.com/macros/s/AKfycbxp16KESUsNMtAmHbei7V4ckoTWMFtB1eJng_hsJF5SQ3Ao-MQeooiHNXCcVSYO-9KFTA/exec?sheet=Login",
+        "https://script.google.com/macros/s/AKfycbz1nUok4Y74tWerBoTcXTEAFtZnDwhUD3_sMTkF3-aRDptReusAmy2__Yw2f-YY_GQp/exec?sheet=Login",
       )
       const data = await response.json()
 
@@ -139,7 +139,7 @@ export default function MasterDashboard() {
     try {
       setLoading(true)
       const response = await fetch(
-        "https://script.google.com/macros/s/AKfycbxp16KESUsNMtAmHbei7V4ckoTWMFtB1eJng_hsJF5SQ3Ao-MQeooiHNXCcVSYO-9KFTA/exec?sheet=All%20Systems",
+        "https://script.google.com/macros/s/AKfycbz1nUok4Y74tWerBoTcXTEAFtZnDwhUD3_sMTkF3-aRDptReusAmy2__Yw2f-YY_GQp/exec?sheet=All%20Systems",
       )
       const data = await response.json()
 
